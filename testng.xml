@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="AutomationProjectStructureSuite">
+
+	 <listeners>
+
+        <listener class-name=
+        "com.mlp.AutomationProjectStructure.listeners.TestListener"/>
+
+    </listeners>
+
+    <test name="LoginTests">
+
+        <classes>
+
+            <class name=
+            "com.mlp.AutomationProjectStructure.tests.LoginTest"/>
+
+        </classes>
+
+    </test>
+
+    <test name="ProductTests">
+
+        <classes>
+
+            <class name=
+            "com.mlp.AutomationProjectStructure.tests.ProductTest"/>
+
+        </classes>
+
+    </test>
+
+    <test name="CartTests">
+
+        <classes>
+
+            <class name=
+            "com.mlp.AutomationProjectStructure.tests.CartTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>

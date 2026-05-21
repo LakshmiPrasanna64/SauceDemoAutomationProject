@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [AutomationProjectStructureSuite]">
+  <listeners>
+    <listener class-name="com.mlp.AutomationProjectStructure.listeners.TestListener"/>
+  </listeners>
+  <test thread-count="5" name="LoginTests(failed)">
+    <classes>
+      <class name="com.mlp.AutomationProjectStructure.tests.LoginTest">
+        <methods>
+          <include name="verifyLogin"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.mlp.AutomationProjectStructure.tests.LoginTest -->
+    </classes>
+  </test> <!-- LoginTests(failed) -->
+  <test thread-count="5" name="ProductTests(failed)">
+    <classes>
+      <class name="com.mlp.AutomationProjectStructure.tests.ProductTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="verifyProductPage" invocation-numbers="0"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.mlp.AutomationProjectStructure.tests.ProductTest -->
+    </classes>
+  </test> <!-- ProductTests(failed) -->
+</suite> <!-- Failed suite [AutomationProjectStructureSuite] -->
